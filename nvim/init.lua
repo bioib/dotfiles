@@ -1,0 +1,8 @@
+require "foreynd.plugins"
+require "foreynd.colorscheme"
+require "foreynd.lsp"
+require "foreynd.nvim-cmp"
+require "foreynd.treesitter"
+require "foreynd.options"
+require "foreynd.autopairs"
+require "foreynd.lualine"
